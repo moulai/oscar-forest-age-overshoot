@@ -1,0 +1,113 @@
+dataset,source_doi,region,series,stand_id,age_yr,age_min_yr,age_max_yr,npp_tree_mgc_ha_yr,npp_total_mgc_ha_yr,kind,old_reference,source_locator,stand_age_class,site_stratum
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,473,5,5,151,0.35674360,1.88383781,site_biometric,no,Zenodo 7312986 data row 47,initiation,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,237,7,5,151,0.43302797,1.92754202,site_biometric,no,Zenodo 7312986 data row 24,initiation,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,74,20,5,151,3.27240204,4.97894507,site_biometric,no,Zenodo 7312986 data row 9,initiation,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,89,22,5,151,1.79906103,3.59036516,site_biometric,no,Zenodo 7312986 data row 12,initiation,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,226,26,5,151,1.70654068,3.03303626,site_biometric,no,Zenodo 7312986 data row 23,initiation,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,485,27,5,151,1.13016001,2.71824500,site_biometric,no,Zenodo 7312986 data row 49,initiation,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,128,31,5,151,1.55604812,3.14904544,site_biometric,no,Zenodo 7312986 data row 15,young,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,175,57,5,151,1.85269111,2.66060455,site_biometric,no,Zenodo 7312986 data row 20,young,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,48,58,5,151,2.27223494,3.57239100,site_biometric,no,Zenodo 7312986 data row 5,young,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,464,58,5,151,2.49532482,3.97530721,site_biometric,no,Zenodo 7312986 data row 45,young,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,78,61,5,151,3.41961733,4.40669004,site_biometric,no,Zenodo 7312986 data row 10,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,138,62,5,151,3.84878977,4.89467415,site_biometric,no,Zenodo 7312986 data row 16,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,53,63,5,151,1.82385893,3.54298367,site_biometric,no,Zenodo 7312986 data row 6,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,160,67,5,151,3.87592582,5.28253837,site_biometric,no,Zenodo 7312986 data row 17,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,460,68,5,151,3.19526117,4.46555128,site_biometric,no,Zenodo 7312986 data row 44,middle-aged,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,63,74,5,151,1.49760960,2.68920727,site_biometric,no,Zenodo 7312986 data row 7,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,240,75,5,151,5.13888407,6.01732162,site_biometric,no,Zenodo 7312986 data row 25,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,82,80,5,151,2.72373526,4.39626351,site_biometric,no,Zenodo 7312986 data row 11,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,168,83,5,151,2.06821839,2.48956543,site_biometric,no,Zenodo 7312986 data row 18,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,255,88,5,151,1.65317200,2.37759489,site_biometric,no,Zenodo 7312986 data row 28,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,329,90,5,151,3.35239357,4.27353440,site_biometric,no,Zenodo 7312986 data row 35,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,384,90,5,151,2.13890911,2.84079815,site_biometric,no,Zenodo 7312986 data row 40,mature,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,341,97,5,151,3.51662763,4.75999272,site_biometric,no,Zenodo 7312986 data row 36,mature,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,295,101,5,151,3.11180172,4.65636747,site_biometric,no,Zenodo 7312986 data row 30,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,420,104,5,151,2.63785328,3.17409572,site_biometric,no,Zenodo 7312986 data row 43,mature,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,217,131,5,151,1.65980599,2.47904252,site_biometric,yes,Zenodo 7312986 data row 22,old,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,245,151,5,151,2.01987212,2.96488530,site_biometric,yes,Zenodo 7312986 data row 26,old,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,pine,347,151,5,151,3.84726797,4.49570753,site_biometric,yes,Zenodo 7312986 data row 37,old,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,516,7,7,211,0.42229062,1.74694550,site_biometric,no,Zenodo 7312986 data row 51,initiation,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,39,24,7,211,1.57799773,3.09855402,site_biometric,no,Zenodo 7312986 data row 4,initiation,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,19,35,7,211,3.48029095,4.88985473,site_biometric,no,Zenodo 7312986 data row 3,young,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,16,41,7,211,0.66675292,2.44947975,site_biometric,no,Zenodo 7312986 data row 2,young,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,187,49,7,211,3.24469681,4.20889112,site_biometric,no,Zenodo 7312986 data row 21,young,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,409,50,7,211,2.28903878,3.26280930,site_biometric,no,Zenodo 7312986 data row 42,young,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,500,53,7,211,3.31138148,4.33858619,site_biometric,no,Zenodo 7312986 data row 50,young,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,307,62,7,211,1.42482650,2.68472576,site_biometric,no,Zenodo 7312986 data row 33,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,391,63,7,211,1.78853452,2.96746586,site_biometric,no,Zenodo 7312986 data row 41,middle-aged,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,123,68,7,211,1.90049039,2.58293644,site_biometric,no,Zenodo 7312986 data row 14,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,171,68,7,211,2.74309063,3.19595846,site_biometric,no,Zenodo 7312986 data row 19,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,475,69,7,211,2.57818902,3.27014083,site_biometric,no,Zenodo 7312986 data row 48,middle-aged,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,354,78,7,211,3.61601171,4.80510445,site_biometric,no,Zenodo 7312986 data row 38,middle-aged,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,118,80,7,211,2.53484720,3.65608529,site_biometric,no,Zenodo 7312986 data row 13,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,378,80,7,211,3.02927451,4.32639877,site_biometric,no,Zenodo 7312986 data row 39,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,68,84,7,211,1.55571234,2.43664228,site_biometric,no,Zenodo 7312986 data row 8,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,313,95,7,211,2.10815046,2.64038260,site_biometric,no,Zenodo 7312986 data row 34,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,302,104,7,211,3.21254634,3.54908727,site_biometric,no,Zenodo 7312986 data row 32,mature,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,292,105,7,211,3.98309413,4.41807304,site_biometric,no,Zenodo 7312986 data row 29,mature,sediment
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,299,154,7,211,2.63704286,3.47317610,site_biometric,yes,Zenodo 7312986 data row 31,old,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,468,164,7,211,3.97342463,4.67614898,site_biometric,yes,Zenodo 7312986 data row 46,old,till
+peichl2023,10.1111/gcb.16534,Sweden_Krycklan,spruce,248,211,7,211,2.77629704,3.08667523,site_biometric,yes,Zenodo 7312986 data row 27,old,till
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,10,10,115,5.22609359,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,15,10,115,6.49036179,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,20,10,115,7.06280664,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,25,10,115,7.19401638,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",peak,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,30,10,115,7.07070488,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,40,10,115,6.51860355,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,60,10,115,5.48631459,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,80,10,115,4.98381917,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,88,10,115,4.88468125,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,100,10,115,4.79655148,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,C_lanceolata,,115,10,115,4.74425538,,inventory_sem_fit,yes,"Eq 5 and Table 4 XLSX row 3; Figs 2,3,5",late_supported_point,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,10,10,125,3.49284671,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,15,10,125,4.83864600,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,20,10,125,6.00692096,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,25,10,125,6.80739995,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,30,10,125,7.16864906,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,32,10,125,7.20005553,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",peak,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,40,10,125,6.86593279,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,60,10,125,5.20783335,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,80,10,125,4.40361082,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,88,10,125,4.28293088,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,100,10,125,4.19855743,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,P_massoniana,,125,10,125,4.15729243,,inventory_sem_fit,yes,"Eq 5 and Table 4 XLSX row 4; Figs 2,3,5",late_supported_point,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,10,10,60,4.85305611,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,15,10,60,6.52204434,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,20,10,60,7.35230695,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,24,10,60,7.53667794,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",peak,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,25,10,60,7.53283171,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,30,10,60,7.30860074,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,40,10,60,6.39687121,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,OCF,,60,10,60,4.92697932,,inventory_sem_fit,yes,"Eq 5 and Table 4 XLSX row 5; Figs 2,3,5",late_supported_point,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,Eucalyptus,,5,5,30,6.62952739,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 6; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,Eucalyptus,,9,5,30,8.18325438,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 6; Figs 2,3,5",peak,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,Eucalyptus,,10,5,30,8.14082558,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 6; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,Eucalyptus,,15,5,30,7.03776696,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 6; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,Eucalyptus,,20,5,30,5.92373106,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 6; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,Eucalyptus,,25,5,30,5.29836872,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 6; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,Eucalyptus,,30,5,30,5.01639380,,inventory_sem_fit,yes,"Eq 5 and Table 4 XLSX row 6; Figs 2,3,5",late_supported_point,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,10,10,65,3.77666532,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,15,10,65,5.51567242,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,20,10,65,6.87744726,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,25,10,65,7.81334357,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,30,10,65,8.35637583,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,37,10,65,8.59486425,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",peak,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,40,10,65,8.55953723,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,60,10,65,7.41360658,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,HWB,,65,10,65,7.07399605,,inventory_sem_fit,yes,"Eq 5 and Table 4 XLSX row 7; Figs 2,3,5",late_supported_point,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,10,10,60,5.46642205,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,15,10,60,7.33294454,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,20,10,60,8.16544020,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,22,10,60,8.24333384,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",peak,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,25,10,60,8.15815449,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,30,10,60,7.67565664,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,40,10,60,6.39790892,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,SWB,,60,10,60,5.00769579,,inventory_sem_fit,yes,"Eq 5 and Table 4 XLSX row 8; Figs 2,3,5",late_supported_point,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,MF,,15,15,80,5.75629076,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 9; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,MF,,20,15,80,6.88835795,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 9; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,MF,,25,15,80,7.49221909,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 9; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,MF,,30,15,80,7.67986529,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 9; Figs 2,3,5",peak,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,MF,,40,15,80,7.30800263,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 9; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,MF,,60,15,80,5.86300702,,inventory_sem_fit,no,"Eq 5 and Table 4 XLSX row 9; Figs 2,3,5",supported_figure_window,
+li2025_fujian,10.5194/bg-22-5705-2025,China_Fujian,MF,,80,15,80,4.96954612,,inventory_sem_fit,yes,"Eq 5 and Table 4 XLSX row 9; Figs 2,3,5",late_supported_point,

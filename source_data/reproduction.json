@@ -1,0 +1,477 @@
+{
+  "run": {
+    "output_root": "outputs/age_module",
+    "input_manifest": "data/processed/forest_age/manifest.json",
+    "input_manifest_sha256": "7294de0190488461d1264a5bde68626588f7b00eb690ed0309caace0eb086383",
+    "trajectory_input_manifest_sha256": "53a5b7ef59bb4426bed973663324afd10b1ddc3649ec81ba3a8413726dddddcd",
+    "forest_latitude_mask": "inputs/spatial/forest850_region_weights.nc",
+    "forest_latitude_mask_year": 850,
+    "forest_latitude_mask_sha256": "2c47b40675cc29e08dabe0bba63ad75a6584bb6993c82656c26fc752797ab6f7"
+  },
+  "stages": [
+    {
+      "script": "scripts/extract_cohort_responses.py",
+      "tables": [
+        "forest_age_2020.csv",
+        "stand_carbon_pools.csv",
+        "regional_stand_clocks.csv",
+        "direct_npp_by_age.csv",
+        "paired_pathway_timeseries.csv",
+        "wood_load_members.csv",
+        "clearing_by_age_and_pathway.csv",
+        "retention_members.csv",
+        "redistribution_carbon_pools.csv",
+        "redistribution_members.csv",
+        "historical_atmosphere.csv",
+        "pathway_members.csv",
+        "analysis/regional_overshoot_carbon.csv",
+        "analysis/paired_cooling_timeseries.csv"
+      ]
+    },
+    {
+      "script": "scripts/extract_experiment_tables.py",
+      "tables": [
+        "eval_2020_fra_coverage.csv",
+        "eval_2020_regional_stats.csv",
+        "eval_2020_zone_carbon.csv",
+        "idealized_zone_and_global_curves.csv",
+        "wood_load_summary.csv",
+        "zonal_carbon_timing.csv",
+        "pathway_summary.csv",
+        "retention_temperature.csv",
+        "analysis/eval_2020_age_bands.csv",
+        "analysis/birth_source_contrasts.csv",
+        "analysis/birth_source_timeseries.csv",
+        "analysis/overshoot_phases.csv",
+        "analysis/policy_summary.csv",
+        "analysis/return_state_transitions.csv"
+      ]
+    },
+    {
+      "script": "scripts/extract_regional_statistics.py",
+      "tables": [
+        "historical_forest_area.csv",
+        "historical_endpoints.csv",
+        "analysis/birth_source_members.csv"
+      ]
+    },
+    {
+      "script": "scripts/extract_cohort_and_land_ledgers.py",
+      "tables": [
+        "age_year_direct_npp.csv",
+        "analysis/land_ledger_timeseries.csv"
+      ]
+    },
+    {
+      "script": "scripts/extract_endpoint_and_service_statistics.py",
+      "assembled_inputs": [
+        "historical_endpoints.csv",
+        "idealized_zone_and_global_curves.csv",
+        "analysis/policy_summary.csv",
+        "retention_members.csv",
+        "redistribution_members.csv"
+      ],
+      "tables": [
+        "historical_endpoints.csv",
+        "idealized_zone_and_global_curves.csv",
+        "analysis/policy_summary.csv"
+      ]
+    },
+    {
+      "script": "scripts/extract_landuse.py",
+      "tables": [
+        "annual_forest_land_use.csv"
+      ]
+    }
+  ],
+  "retained_inputs_sha256": {
+    "obs_dben.csv": "dabab7801d0e48b5e5ded58e581a180cbb77b4c96b102de193b2a16c25669cdc",
+    "obs_inventory_shapes.csv": "66db12ec7aa7f759d82184b95c08084d3be59a7b5542b738553984a50b371872",
+    "obs_luyssaert2008.csv": "3ca2b74b82af6ee1f59baafa959a5e7370c7f666363a0ed3b74932b00988f685",
+    "obs_peichl2023.csv": "cdd558934f4689611ae33aab1ab634641de582d6144cab0f35d0a77815c53ba3",
+    "obs_tang2014.csv": "bf1be13b8232095c8ea8c0b87e327f8c87b806386fd0a890ccdc53a59394889a",
+    "regional_map_geometry.nc": "ac4fcc8efb7e7410ac41bacba1b01be4ff13ca3c350cac183dab99adc488c957"
+  },
+  "member_identity": {
+    "member_count": 500,
+    "member_position": "Zero-based position in the original ensemble order and the NetCDF config coordinate.",
+    "source_config": "Original joint-ensemble member ID. The ordered mapping comes from run.input_manifest source_config.",
+    "ordered_source_config": "Compatibility alias for source_config where present.",
+    "tables": {
+      "historical_endpoints.csv": {
+        "group_by": [],
+        "groups": [
+          []
+        ],
+        "raw_source_config_is": "member_position"
+      },
+      "pathway_members.csv": {
+        "group_by": [
+          "scenario"
+        ],
+        "groups": [
+          [
+            "H"
+          ],
+          [
+            "HL"
+          ],
+          [
+            "M"
+          ],
+          [
+            "VL"
+          ],
+          [
+            "LN"
+          ]
+        ]
+      },
+      "wood_load_members.csv": {
+        "group_by": [
+          "scenario",
+          "m"
+        ],
+        "groups": [
+          [
+            "VL",
+            "0.0"
+          ],
+          [
+            "VL",
+            "0.15"
+          ],
+          [
+            "VL",
+            "0.32"
+          ],
+          [
+            "VL",
+            "0.5"
+          ],
+          [
+            "LN",
+            "0.0"
+          ],
+          [
+            "LN",
+            "0.15"
+          ],
+          [
+            "LN",
+            "0.32"
+          ],
+          [
+            "LN",
+            "0.5"
+          ]
+        ]
+      },
+      "retention_members.csv": {
+        "group_by": [
+          "scenario",
+          "production",
+          "cutoff_years"
+        ],
+        "groups": [
+          [
+            "VL",
+            "on",
+            "10"
+          ],
+          [
+            "VL",
+            "on",
+            "20"
+          ],
+          [
+            "VL",
+            "on",
+            "30"
+          ],
+          [
+            "VL",
+            "on",
+            "40"
+          ],
+          [
+            "VL",
+            "off",
+            "40"
+          ],
+          [
+            "LN",
+            "on",
+            "10"
+          ],
+          [
+            "LN",
+            "on",
+            "20"
+          ],
+          [
+            "LN",
+            "on",
+            "30"
+          ],
+          [
+            "LN",
+            "on",
+            "40"
+          ],
+          [
+            "LN",
+            "off",
+            "40"
+          ]
+        ]
+      },
+      "redistribution_members.csv": {
+        "group_by": [
+          "scenario"
+        ],
+        "groups": [
+          [
+            "VL"
+          ],
+          [
+            "LN"
+          ]
+        ]
+      },
+      "analysis/birth_source_members.csv": {
+        "group_by": [
+          "scenario"
+        ],
+        "groups": [
+          [
+            "VL"
+          ],
+          [
+            "LN"
+          ]
+        ],
+        "raw_source_config_is": "source_config"
+      }
+    }
+  },
+  "peak_conventions": {
+    "warming_peak": {
+      "years_inclusive": [
+        2022,
+        2099
+      ],
+      "temperature": "Annual D_Tg after subtracting the member and arm's own 2013–2022 mean and adding 1.15 degrees C.",
+      "ties": "latest year"
+    },
+    "cumulative_net_uptake": {
+      "quantity": "D_Fland minus D_Eluc, positive into land, summed within each member before ensemble aggregation.",
+      "first_year": 2023,
+      "last_year": 2099,
+      "prepeak_includes_peak_year": true,
+      "postpeak_starts_after_peak_year": true
+    },
+    "fields": {
+      "zonal_carbon_timing.csv": {
+        "rows": {
+          "period": [
+            "prepeak",
+            "postpeak"
+          ]
+        },
+        "boundary": "each member's own H0 peak in the same emissions-driven pathway"
+      },
+      "analysis/regional_overshoot_carbon.csv": {
+        "rows": {
+          "period": [
+            "prepeak",
+            "postpeak"
+          ]
+        },
+        "boundary": "each member's own H0 peak in the same emissions-driven pathway"
+      },
+      "pathway_members.csv": {
+        "columns": [
+          "dC_prepeak_emis",
+          "dC_postpeak_emis"
+        ],
+        "boundary_column": "peak_yr_H0_aligned"
+      },
+      "wood_load_members.csv": {
+        "columns": [
+          "dC_prepeak_PgC",
+          "dC_postpeak_PgC"
+        ],
+        "boundary_table": "pathway_members.csv",
+        "boundary_column": "peak_yr_H0_aligned",
+        "join_by": [
+          "scenario",
+          "source_config"
+        ]
+      },
+      "wood_load_summary.csv": {
+        "rows": {
+          "metric": [
+            "dC_prepeak_PgC"
+          ]
+        },
+        "boundary": "each member's own H0 peak in the same emissions-driven pathway"
+      },
+      "direct_npp_by_age.csv": {
+        "boundary_by_window": {
+          "prepeak_own_H0": "each member's own H0 peak, inclusive",
+          "prepeak_2023_2047": "common calendar year 2047, inclusive",
+          "century_2023_2099": "2099, inclusive"
+        },
+        "quantity": "mean annual same-state direct NPP and area starting in 2023"
+      },
+      "paired_pathway_timeseries.csv": {
+        "columns": [
+          "dC_cum_emis_PgC_median"
+        ],
+        "annotation_years": {
+          "VL": 2047,
+          "LN": 2060
+        },
+        "boundary": "common calendar year given by the pathway's median H0 peak year"
+      },
+      "redistribution_members.csv": {
+        "columns": [
+          "dC_prepeak_PgC"
+        ],
+        "annual_mean_stock_columns": [
+          "dCveg_peak_PgC",
+          "dNetC_peak_PgC"
+        ],
+        "boundary_column": "peak_yr_H1_aligned",
+        "boundary": "each member's peak in the unprotected H1 baseline"
+      },
+      "redistribution_carbon_pools.csv": {
+        "rows": {
+          "kind": [
+            "pool_own_H1_peak_PgC"
+          ]
+        },
+        "quantity": "duration-weighted annual means of substep-end stocks",
+        "boundary": "each member's peak in the unprotected H1 baseline"
+      },
+      "analysis/policy_summary.csv": {
+        "columns": [
+          "dC_prepeak_med",
+          "dC_prepeak_q05",
+          "dC_prepeak_q95"
+        ],
+        "boundary_by_ref": {
+          "H0_baseline": "each member's peak in the unprotected H0 baseline",
+          "H1_baseline": "each member's peak in the unprotected H1 baseline"
+        }
+      },
+      "analysis/birth_source_contrasts.csv": {
+        "metric_suffixes": [
+          "_to_p00_PgC",
+          "_at_p00_K",
+          "_at_p00_ppm"
+        ],
+        "boundary": "each member's own peak in the 00 (H0) baseline"
+      },
+      "analysis/birth_source_members.csv": {
+        "columns": [
+          "E0_T_at_p00_K",
+          "N0_T_at_p00_K",
+          "total_T_at_p00_K"
+        ],
+        "quantity": "temperature at the common member-specific calendar boundary",
+        "boundary": "each member's own peak in the 00 (H0) baseline"
+      },
+      "analysis/overshoot_phases.csv": {
+        "boundary": "H1 upcrossing, peak and return years for members with a complete H1 overshoot cycle"
+      },
+      "outputs/age_module/own_history_analysis/paired_members_all500.csv": {
+        "columns": [
+          "delta_prepeak_net_PgC"
+        ],
+        "boundary_column": "comparison_window_max_year",
+        "boundary": "each member's own H1 peak in the same emissions-driven pathway"
+      }
+    }
+  },
+  "table_conventions": {
+    "historical_endpoints.csv": {
+      "comparison": "Historical emissions H1 minus H0, paired by original member.",
+      "stock_source": "historical_emissions/{H0,H1}/final_state.nc at the end of 2022",
+      "stock_variables": {
+        "forest_wood_carbon_PgC": [
+          "rf_W_primary",
+          "rf_W_forest"
+        ],
+        "forest_fine_carbon_PgC": [
+          "rf_F_primary",
+          "rf_F_forest"
+        ],
+        "nonforest_live_carbon_PgC": [
+          "rf_C_nonforest"
+        ],
+        "cwd_carbon_PgC": [
+          "rf_C_cwd"
+        ],
+        "soil_carbon_PgC": [
+          "rf_C_soil"
+        ],
+        "product_carbon_PgC": [
+          "rf_C_hwp"
+        ]
+      },
+      "annual_source": "historical_emissions/{H0,H1}/annual_summary.nc. The 2022 CO2 and temperature fields are duration-weighted annual means. Net land uptake comes from annual exchanges, summed over 1751–2022 for the cumulative field."
+    },
+    "idealized_zone_and_global_curves.csv": {
+      "paired_fields": [
+        "g_ratio_vs_off",
+        "delta_cumulative_net_uptake_MgC_ha"
+      ],
+      "production_off_arm_by_schedule": {
+        "single_pulse": "L2",
+        "distributed_over_20_years": "L4"
+      },
+      "aggregation": "Aggregate each trajectory across regions using the 2020 modeled regional forest area medians before forming the within-member ratio or difference."
+    },
+    "redistribution_members.csv": {
+      "stock_quantity": "Duration-weighted annual means of substep-end stocks from annual_summary.nc, P1 minus unprotected H1. The difference at the shared 2022 initial state is zero.",
+      "stock_columns_by_year": {
+        "unprotected_H1_peak": [
+          "dCveg_peak_PgC",
+          "dNetC_peak_PgC"
+        ],
+        "2099": [
+          "dCveg_2099_PgC",
+          "dNetC_2099_PgC"
+        ]
+      },
+      "Q_change_pct": "100 times the paired change in aboveground live carbon harvested from secondary forest divided by the original request. Fig. 5b uses the actual harvest in unprotected H1 as the denominator."
+    },
+    "redistribution_carbon_pools.csv": {
+      "annual_mean_stock_rows": {
+        "kind": [
+          "pool_own_H1_peak_PgC",
+          "pool_2099_PgC"
+        ]
+      },
+      "stock_quantity": "Duration-weighted annual means of substep-end stocks from annual_summary.nc, P1 minus unprotected H1. The difference at the shared 2022 initial state is zero."
+    },
+    "retention_members.csv": {
+      "Q_change_pct": "100 times the paired change in aboveground live carbon harvested from secondary forest divided by the original request. Fig. 5b plots the reduction relative to the actual harvest in the unprotected baseline."
+    },
+    "analysis/policy_summary.csv": {
+      "Q_time_window": [
+        2023,
+        2099
+      ],
+      "Q_shortfall_PgC_med": "Median absolute undelivered amount in the policy arm.",
+      "effect_Q_shortfall_PgC_med": "Median paired policy-minus-baseline change in the undelivered amount.",
+      "Q_change_pct": "100 times the paired change in aboveground live carbon harvested from secondary forest divided by the original request.",
+      "wood_delivery_reduction_pct_of_baseline": "Minus 100 times the paired change in aboveground live carbon harvested from secondary forest divided by the actual harvest in the unprotected baseline. Fig. 5b plots this quantity for H1 policies.",
+      "unmet_planting_Mha_med": "Median cumulative undelivered gross nonforest-to-forest area requests from 2023 to 2099, using the formal conversion service ledger for P1.",
+      "saved_forest_2099_Mha_med": "Median paired change in duration-weighted 2099 standing forest area, including unaged primary forest, from detailed_age_annual.nc.",
+      "saved_forest_ge40_2099_Mha_med": "Median paired change in duration-weighted 2099 standing area in the age-resolved groups 40–59, 60–99 and 100 years or older."
+    }
+  }
+}
