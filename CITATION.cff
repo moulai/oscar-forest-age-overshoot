@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this software and the OSCAR and input-data publications identified in the documentation."
+type: software
+title: "Forest demography shifts regrowth carbon uptake past overshoot peaks"
+abstract: "OSCAR v4-beta2 with annual forest cohorts, age-dependent production, matched CMIP7 pathways and secondary forest management experiments."
+date-released: 2026-12-10
+url: "https://github.com/moulai/oscar-forest-age-overshoot"
+repository-code: "https://github.com/moulai/oscar-forest-age-overshoot"
+license: CECILL-2.1
+authors:
+  - family-names: Lai
+    given-names: Yuqin
+  - family-names: Fu
+    given-names: Bo
+  - family-names: Zhu
+    given-names: Biqing
+  - family-names: He
+    given-names: Yue
+  - family-names: Liu
+    given-names: Chenxi
+  - family-names: Chen
+    given-names: Guolong
+  - family-names: Jiang
+    given-names: Yongye
+  - family-names: Tian
+    given-names: Hongjin
+  - family-names: Gasser
+    given-names: Thomas
+  - family-names: Li
+    given-names: Bengang
